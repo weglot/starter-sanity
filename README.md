@@ -28,9 +28,9 @@ No locale fields and no duplicate documents in Sanity.
 
 **The fastest way:** deploy it on Vercel in one click. Vercel asks for your keys during setup, with a link to create a free Weglot account.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fweglot%2Fsanity-starter&project-name=sanity-weglot-starter&env=WEGLOT_API_KEY%2CNEXT_PUBLIC_SANITY_PROJECT_ID%2CNEXT_PUBLIC_SANITY_DATASET%2CNEXT_PUBLIC_SITE_URL&envDescription=Your%20Weglot%20project%20key%20%28starts%20with%20pk_%2C%20free%20account%20in%202%20minutes%29%2C%20your%20Sanity%20project%20ID%20and%20dataset%2C%20and%20your%20site%20URL.&envLink=https%3A%2F%2Fauth.weglot.com%2Fregister%2Freact%3Futm_source%3Dsanity_starter%26utm_medium%3Dreferral%26utm_campaign%3Dsanity_starter)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fweglot%2Fstarter-sanity&project-name=sanity-weglot-starter&env=WEGLOT_API_KEY%2CNEXT_PUBLIC_SANITY_PROJECT_ID%2CNEXT_PUBLIC_SANITY_DATASET%2CNEXT_PUBLIC_SITE_URL&envDescription=Your%20Weglot%20project%20key%20%28starts%20with%20pk_%2C%20free%20account%20in%202%20minutes%29%2C%20your%20Sanity%20project%20ID%20and%20dataset%2C%20and%20your%20site%20URL.&envLink=https%3A%2F%2Fauth.weglot.com%2Fregister%2Freact%3Futm_source%3Dsanity_starter%26utm_medium%3Dreferral%26utm_campaign%3Dsanity_starter)
 
-<!-- If this repository lives somewhere else than weglot/sanity-starter, update the repository-url in the button link. -->
+<!-- If this repository lives somewhere else than weglot/starter-sanity, update the repository-url in the button link. -->
 
 **On your computer:**
 
