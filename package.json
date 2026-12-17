@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "private": true,
   "engines": {
-    "node": ">=22.12"
+    "node": ">=22.22.2"
   },
   "scripts": {
     "predev": "node scripts/weglot-setup.mjs",
@@ -24,12 +24,12 @@
     "@sanity/client": "^8.16.0",
     "@types/sanitize-html": "^2.16.2",
     "@weglot/translate-react": "^0.4.0",
-    "next": "^16.4.6",
+    "next": "^16.5.3",
     "next-sanity": "^13.4.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "sanitize-html": "^2.18.2",
-    "sanity": "^6.23.0",
+    "sanity": "^7.1.0",
     "styled-components": "^6.6.0"
   },
   "description": "Sanity + Next.js starter translated with Weglot: one URL per language, hreflang, sitemap and embedded Studio",

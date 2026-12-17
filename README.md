@@ -20,7 +20,7 @@ No locale fields and no duplicate documents in Sanity.
 
 ## Requirements
 
-- Node.js 22.12 or later (required by Sanity Studio)
+- Node.js 22.22.2 or later (required by Sanity Studio v7)
 - A Sanity project (free plan is fine)
 - A Weglot 2.0 project and its key (starts with `pk_`). Its languages decide which languages the site is translated into. No account yet? [Create one here](https://auth.weglot.com/register/react?utm_source=sanity_starter&utm_medium=referral&utm_campaign=sanity_starter).
 
